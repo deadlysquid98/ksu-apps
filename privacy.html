@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy – Independent Facilities staff apps</title>
-  <meta name="description" content="Privacy Policy for KSU Meter Reader and the Custodial app, independent tools for Facilities staff at Kansas State University. Effective November 30, 2026.">
+  <meta name="description" content="Privacy Policy for KSU Meter Reader and Custodial, independent tools for Facilities staff at Kansas State University. Effective November 30, 2026.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -25,131 +25,123 @@
 
     <p>This Privacy Policy applies to both of the following iOS and iPadOS apps (the “Apps”):</p>
     <ul>
-      <li><strong>K-State Facilities Custodial</strong> <span class="confirm">[CONFIRM: exact App Store name]</span></li>
-      <li><strong>KSU Meter Reader</strong> (App Store name)</li>
+      <li><strong>Custodial</strong> (not on the App Store yet; this is the name on the home screen, not an App Store name)</li>
+      <li><strong>KSU Meter Reader</strong> (App Store name; the name on the home screen is Meter Reader)</li>
     </ul>
 
     <p>The Apps are developed and published by Daniel Kelley, an individual enrolled in the Apple Developer Program (“the Developer”). They are intended for Facilities staff at Kansas State University in the course of their work.</p>
 
     <div class="notice">
-      <strong>These are not official Kansas State University apps.</strong> They are not endorsed by, approved by, or affiliated with Kansas State University. The names “K-State,” “K-State Facilities,” and “KSU” are used only to describe the intended users. This policy does not use official university logos or trademarks.
+      <strong>These are not official Kansas State University apps.</strong> They are not endorsed by, approved by, or affiliated with Kansas State University. The names “K-State,” “K-State Facilities,” and “KSU” are used only to describe the intended users. This website does not display university logos.
     </div>
 
-    <p>If you have questions about this policy, contact <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a>.</p>
+    <p>If you have questions about this policy, contact <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a>. That address is not the university IT help desk.</p>
 
     <h2>1. A short summary</h2>
     <ul>
       <li>The Apps are independent workplace tools, not official university software and not consumer social apps.</li>
       <li>They are not intended for children.</li>
-      <li>The Apps include <strong>no advertising</strong>, <strong>no third-party tracking</strong>, and <strong>no sale of personal data</strong>.</li>
-      <li>Data is used only to support Facilities operations (signing in, viewing work orders, recording meter readings, and diagnosing crashes).</li>
-      <li>Device location services (GPS or coarse location) are <strong>not</strong> used in the current designs.</li>
-      <li>K-State Facilities Custodial does <strong>not</strong> use the camera or photo library in the current design.</li>
-      <li>KSU Meter Reader uses the <strong>camera</strong> to scan asset tags and, if you choose, to photograph a meter. Readings and optional photos and notes can be stored on the device until a batch is submitted to AiM.</li>
-      <li>Staff sign in to both Apps with credentials provided to them.</li>
-      <li>The Apps collect <strong>crash data</strong> to help find and fix failures. <span class="confirm">[CONFIRM: the crash-reporting provider. This policy assumes Apple’s built-in crash reports, not a third-party crash SDK.]</span></li>
-      <li>Data the Apps keep (including pending and submitted readings, meter photos, notes, and cached data) is retained for <strong>30 days</strong>. Records stored in AiM may be kept for a different period.</li>
+      <li>The Apps include <strong>no advertising</strong>, <strong>no tracking</strong>, and <strong>no sale of personal data</strong>. They do not use analytics, device location, the device’s contacts, health data, or payment data.</li>
+      <li>Staff enter a login in Settings and tap Save. Meter Reader uses an AiM username and password. Custodial uses a ReADY reporting username and password. The username and password stay on the device until someone saves a different login or deletes the app. There is no timed expiry.</li>
+      <li>The button labeled “Sign in with K-State eID” does not connect to eID. It only opens a local session on the device.</li>
+      <li>KSU Meter Reader sends the AiM username, odometer readings, and, when entered, gallons and price per gallon to AiM. Optional meter photos and notes stay on the device. Submit does not upload the photo.</li>
+      <li>Custodial sends the ReADY username to the ReADY host and downloads open custodial and pest requests for the signed-in staff member to view. It does not update those requests, and it does not send requester contact information to a developer server.</li>
+      <li>Neither app includes a crash-reporting SDK. Apple’s optional “Share With App Developers” setting is Apple’s, not a feature of these apps.</li>
+      <li>Deleting an app removes what that app stored on the device, subject to the person’s own backups. Emailing support does not delete an odometer row in AiM or a request in ReADY. Those systems keep their own records. The apps do not create the staff member’s university account, and they cannot delete it.</li>
+      <li>Both apps use ordinary HTTPS. Both declare that they do not use non-exempt encryption.</li>
     </ul>
 
     <h2>2. Who this policy covers</h2>
-    <p>This policy describes information the Apps may collect, display, store, or transmit when used by authorized Facilities staff. It does not cover Kansas State University’s own websites, the ReADY / AiM system itself, or other university services, except to the extent an App connects to them. Because the Apps are independent, this policy is not a university privacy policy.</p>
-    <p>Once information is sent to AiM or loaded from ReADY, it is also subject to whatever rules apply to those systems. Those rules may differ from this policy, including retention.</p>
+    <p>This policy describes information the Apps may collect, display, store, or transmit when used by authorized Facilities staff. It does not cover Kansas State University’s own websites, AiM, ReADY, or other university services, except to the extent an App connects to them. Because the Apps are independent, this policy is not a university privacy policy.</p>
+    <p>Once information is sent to AiM or loaded from ReADY, it is also subject to whatever rules apply to those systems.</p>
 
     <h2>3. Information the Apps may handle</h2>
-    <p>The sections below are written to line up with Apple’s App Privacy questionnaire in App Store Connect (data types, intended use, whether data is linked to the user’s identity, and whether it is used for tracking). Complete the questionnaire to match what the shipping builds actually do, after you resolve any remaining <span class="confirm">[CONFIRM: …]</span> items.</p>
+    <p>The sections below are written to line up with Apple’s App Privacy questionnaire in App Store Connect (data types, intended use, whether data is linked to the user’s identity, and whether it is used for tracking).</p>
 
     <h3>Data used for tracking</h3>
     <p><strong>None.</strong> The Apps do not track users across other companies’ apps or websites, and they do not use the data for targeted advertising.</p>
 
-    <h3>Data the Apps do not collect (current design)</h3>
-    <p>The current designs do not collect or use:</p>
+    <h3>Data the Apps do not collect</h3>
+    <p>The Apps do not collect or use:</p>
     <ul>
       <li>Health or fitness information</li>
-      <li>Financial information or payment info</li>
-      <li>Precise or coarse <strong>device location</strong></li>
-      <li>Sensitive information as Apple defines it</li>
+      <li>Financial information or payment data</li>
+      <li>Precise or coarse device location</li>
       <li>Contacts from the device address book</li>
       <li>Browsing history or web search history</li>
       <li>Purchase history</li>
       <li>Advertising data</li>
-      <li>Surroundings or environment-scanning data (other than the KSU Meter Reader camera, when you scan a tag or take a meter photo)</li>
+      <li>Analytics</li>
       <li>Data used for the Developer’s marketing</li>
-      <li>Product usage analytics, other than crash data described below</li>
     </ul>
-    <p><span class="confirm">[CONFIRM: “Call requester” in the Custodial app is visual only in the mockup. If a later version places a phone call or reads contacts, update this policy and the App Privacy answers.]</span></p>
+    <p>Neither app includes a crash-reporting SDK. Apple’s optional “Share With App Developers” setting is Apple’s, not a feature of these apps.</p>
 
-    <h3>3.1 K-State Facilities Custodial</h3>
-    <p><strong>Purpose of the app.</strong> Show open custodial work orders from the ReADY environment used by K-State Facilities, grouped by building complex, with urgent counts and elapsed time. The current design is read-only.</p>
-    <p><strong>Account and identifiers.</strong> Staff sign in with credentials provided to them. The App may handle a user ID and related sign-in information, used only for App Functionality, and linked to the staff member’s identity so that only authorized users can see work orders.</p>
-    <p><strong>Work order content (workplace data from ReADY).</strong> The App is designed to display work order numbers, complexes and buildings, room or location descriptions, request types, descriptions, priorities, statuses, requested times or ages, and requester names. This is Facilities operations data from ReADY, not information gathered from the general public. If the App caches work orders on the device, that cache is kept for 30 days. <span class="confirm">[CONFIRM: the exact ReADY / AiM fields used, whether pest-control requests are included, and whether cached work-order content or requester names should be declared as Contact Info or Other User Content in App Store Connect.]</span></p>
-    <p><strong>Photos, camera, and location services.</strong> Not used in the current design. A work order’s room or building location is not the device’s GPS location.</p>
-    <p><strong>Diagnostics.</strong> The App collects crash data so failures can be diagnosed and fixed. <span class="confirm">[CONFIRM: the crash-reporting provider. This policy assumes Apple’s built-in crash reports.]</span> Crash data is used for App Functionality. <span class="confirm">[CONFIRM: whether crash data is linked to the staff member’s identity.]</span></p>
-    <p><strong>Intended Apple privacy uses (Custodial).</strong> App Functionality only (including crash diagnosis). Not used for Third-Party Advertising, the Developer’s Advertising or Marketing, usage Analytics, or Product Personalization.</p>
+    <h3>3.1 Custodial</h3>
+    <p><strong>Purpose of the app.</strong> Show open Custodial Service Request records and open Pest records from ReADY, grouped by building complex, with urgent and today indicators. The app is read-only. It cannot approve, cancel, edit, or otherwise update a request.</p>
+    <p><strong>Account and identifiers.</strong> Staff enter a ReADY reporting username and password in Settings and tap Save. The ReADY username is sent to the ReADY host. This User ID is linked to the person and is used for app functionality. It is not used for tracking. The login stays on the device until someone saves a different login or deletes the app.</p>
+    <p><strong>Work order content.</strong> The app downloads work orders and shows the requester’s name, phone, and email to the signed-in staff member when ReADY has them. It does not send that contact information to a developer server. Phone and Mail open only if the person taps Call requester or Email requester.</p>
+    <p><strong>Photos, camera, and location services.</strong> Not used. A work order’s room or building location is workplace data from ReADY, not the device’s GPS location.</p>
+    <p><strong>Intended Apple privacy uses.</strong> App Functionality only. Not used for Third-Party Advertising, the Developer’s Advertising or Marketing, Analytics, Product Personalization, or tracking.</p>
+    <p>This app does not yet have a privacy manifest file.</p>
 
     <h3>3.2 KSU Meter Reader</h3>
-    <p><strong>Purpose of the app.</strong> Let Facilities staff record utility meter readings, especially odometer-style meters, during a route, save them on the device, and submit them in a batch to AiM.</p>
-    <p><strong>Account and identifiers.</strong> Staff sign in with credentials provided to them. The App may store sign-in information on the device and may send a user identifier with submitted readings so the work can be associated with the person who recorded it. This is used for App Functionality and is linked to the staff member’s identity.</p>
-    <p><strong>Meter readings and notes (user content).</strong> When you save a reading, the App is designed to store, on the device, the asset tag, meter type, value, unit, time captured, optional note, and a status such as pending or submitted. A cache of route asset information (tag, building, meter type, last reading) may also be stored so entry can work offline. On submit, readings are sent to <strong>AiM</strong>. Pending and submitted readings, notes, and cached route data the App keeps are retained for 30 days. <span class="confirm">[CONFIRM: whether a device identifier is included in a batch submission. AiM may retain submitted readings for a different period.]</span></p>
-    <p><strong>Photos or videos (user content).</strong> The App may attach an optional photo of the meter, stored on the device as a compressed image and uploaded with the batch to AiM. The camera permission is used to scan asset tags and to photograph meters. Meter photos the App keeps are retained for 30 days. <span class="confirm">[CONFIRM: whether staff can also pick a photo from the photo library. If yes, add that permission and mention it here.]</span></p>
-    <p><strong>Device location.</strong> Not used in the current design. A building or asset location shown in the App comes from route or asset data, not from Location Services.</p>
-    <p><strong>Diagnostics.</strong> The App collects crash data so failures can be diagnosed and fixed. <span class="confirm">[CONFIRM: the crash-reporting provider. This policy assumes Apple’s built-in crash reports.]</span> Crash data is used for App Functionality. <span class="confirm">[CONFIRM: whether crash data is linked to the staff member’s identity.]</span></p>
-    <p><strong>Intended Apple privacy uses (KSU Meter Reader).</strong> App Functionality only (including crash diagnosis). Photos, readings, notes, and account identifiers are used to record and submit meter data for Facilities operations. They are not used for advertising, tracking, or marketing.</p>
+    <p><strong>Purpose of the app.</strong> Let Facilities staff record odometer readings for motor-pool rental vehicles on Today’s Route, save them on the device, and submit pending rows to AiM.</p>
+    <p><strong>Account and identifiers.</strong> Staff enter an AiM username and password in Settings and tap Save. The AiM username is sent to the AiM host. This User ID is linked to the person and is used for app functionality. It is not used for tracking. The login stays on the device until someone saves a different login or deletes the app.</p>
+    <p><strong>Other user content.</strong> Odometer readings and, when entered, gallons and price per gallon are sent to AiM. This data is linked to the person and is used for app functionality. It is not used for tracking. A pending row stays on the device until the person submits it successfully, edits it, deletes it, or deletes the app.</p>
+    <p><strong>Photos or videos.</strong> No. A meter photo can be taken with the camera or chosen from the photo library, and a note can be added, but photos and notes stay on the device. Submit does not upload the photo.</p>
+    <p><strong>Device location.</strong> Not used. A building or asset location on screen comes from AiM, not from Location Services.</p>
+    <p>The camera permission is for scanning a tag and photographing a meter. The photo-library permission is for attaching an existing picture. Those permissions are not themselves App Privacy data types.</p>
+    <p><strong>Intended Apple privacy uses.</strong> App Functionality only. Not used for advertising, tracking, analytics, or marketing.</p>
 
     <h2>4. How the information is used</h2>
     <p>Information the Apps handle is used only to:</p>
     <ul>
-      <li>Authenticate staff who were given sign-in credentials</li>
-      <li>Display work orders that staff need in order to do their jobs</li>
-      <li>Capture, validate, store temporarily, and submit meter readings to AiM</li>
-      <li>Keep an offline queue so KSU Meter Reader work is not lost without a network connection</li>
-      <li>Diagnose and fix crashes</li>
+      <li>Keep the saved AiM or ReADY login on the device and send the username to the matching host</li>
+      <li>Display open custodial and pest requests to signed-in staff</li>
+      <li>Capture, store pending, and submit odometer readings, and when entered, fuel gallons and price, to AiM</li>
     </ul>
     <p>The Developer does not sell personal data. The Apps do not use the data for advertising or for tracking people across other companies’ products.</p>
 
     <h2>5. How the information is shared</h2>
     <p>The Apps may transmit information to:</p>
     <ul>
-      <li><strong>AiM / ReADY</strong>, to load custodial work orders and to receive submitted meter readings. Information in those systems is also subject to whatever rules apply there, which may differ from this policy, including retention.</li>
-      <li><strong>Apple</strong>, as needed to distribute, install, or operate the Apps through the App Store, TestFlight, or related Apple services, and for crash reports if the crash-reporting provider is Apple’s built-in reporter. <span class="confirm">[CONFIRM: the crash-reporting provider.]</span> The Developer does not use Apple’s data for advertising.</li>
+      <li><strong>AiM</strong>, when KSU Meter Reader submits a reading (the AiM username, the odometer, and, when entered, gallons and price per gallon)</li>
+      <li><strong>ReADY</strong>, when Custodial signs in with the ReADY username and downloads open requests</li>
+      <li><strong>Apple</strong>, as needed to distribute, install, or operate the Apps through the App Store or related Apple services</li>
     </ul>
-    <p>The Developer does not sell personal information and does not share it with data brokers, advertisers, or unrelated third parties.</p>
+    <p>Information in AiM or ReADY is also subject to whatever rules apply there. The Developer does not sell personal information and does not share it with data brokers, advertisers, or unrelated third parties.</p>
 
     <h2>6. Storage, security, and retention</h2>
-    <p><strong>On the device.</strong> KSU Meter Reader is designed to keep pending and submitted readings, optional photos and notes, and a route asset cache on the device. The Custodial app may cache work orders for use after they are loaded. Staff sign-in information may also be stored on the device so you can stay signed in.</p>
-    <p><strong>In AiM / ReADY.</strong> Submitted meter readings and the work-order data the Custodial app displays live in AiM / ReADY, not in a separate consumer cloud account run by the Developer.</p>
-    <p><strong>Security.</strong> The Apps use sign-in credentials provided to staff, and network calls should use HTTPS. No method of transmission or storage is perfectly secure.</p>
-    <p><strong>Retention.</strong> Data the Apps keep, including pending and submitted meter readings, meter photos, notes, and cached work-order or route data, is retained for <strong>30 days</strong>. <span class="confirm">[CONFIRM: 30 days may not describe how long a sign-in session stays on the device.]</span> <span class="confirm">[CONFIRM: AiM’s own retention for work orders and submitted readings may be longer or shorter than 30 days.]</span></p>
+    <p><strong>On the device.</strong> Each app can keep the saved login on the device until someone saves a different login or deletes the app. KSU Meter Reader also keeps pending readings, and any photos or notes, on the device. Nothing in either app expires on a timed schedule.</p>
+    <p><strong>In AiM or ReADY.</strong> Submitted odometer readings live in AiM. Open requests that Custodial displays live in ReADY. Those systems keep their own records.</p>
+    <p><strong>Security.</strong> The Apps use ordinary HTTPS. Both declare that they do not use non-exempt encryption. No method of transmission or storage is perfectly secure.</p>
 
     <h2>7. Your choices and requests</h2>
     <ul>
-      <li>You can deny camera access to KSU Meter Reader in iOS Settings. You can still enter an asset tag by hand. You can also skip attaching a photo.</li>
-      <li>You can delete either App from your device, which removes the App and the data it stored locally, subject to iOS behavior and any backups you have made.</li>
-      <li>To ask a question, request that your access be turned off, or ask what information is associated with your use of the Apps, email <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a>.</li>
+      <li>In KSU Meter Reader, you can deny camera or photo-library access in iOS Settings. You can type an asset tag by hand and skip attaching a photo.</li>
+      <li>You can delete either App from your device, which removes the App and the data it stored locally, including the local login, queued readings, and photos, subject to iOS behavior and any backups you have made.</li>
+      <li>To ask a question, email <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a>. Emailing support does not delete an odometer row in AiM or a request in ReADY. The apps do not create the staff member’s university account, and they cannot delete it.</li>
     </ul>
-    <p>Data the Apps keep is retained for 30 days. Records already stored in AiM may be kept under AiM’s own rules even after the App is deleted. <span class="confirm">[CONFIRM: whether a deletion request can change records already in AiM.]</span></p>
 
     <h2>8. Children</h2>
-    <p>The Apps are workplace tools for Facilities staff. They are not directed at children under 13 (or under 16 where that higher age applies), and the Developer does not knowingly collect personal information from children. If you believe a child has used one of the Apps, contact <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a> so the matter can be reviewed.</p>
+    <p>The Apps are workplace tools for Facilities staff. They are not directed at children under 13 (or under 16 where that higher age applies), and the Developer does not knowingly collect personal information from children. If you believe a child has used one of the Apps, contact <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a>.</p>
 
-    <h2>9. International use</h2>
-    <p>The Apps are designed for use by Facilities staff working at Kansas State University in the United States. <span class="confirm">[CONFIRM: that staff will not be expected to use the Apps from other countries, or describe any additional transfer practice if they will.]</span></p>
+    <h2>9. Changes to this policy</h2>
+    <p>If the Apps’ data practices change, this policy will be updated and the “Last updated” date will change. Material changes should also be reflected in the App Privacy section of App Store Connect before a new version is submitted.</p>
 
-    <h2>10. Changes to this policy</h2>
-    <p>If the Apps’ data practices change (for example, a new sign-in method, a different crash-reporting provider, write-back to ReADY, or a different retention period), this policy will be updated and the “Last updated” date will change. Material changes should also be reflected in the App Privacy section of App Store Connect before a new version is submitted.</p>
+    <h2>10. Contact</h2>
+    <p>Questions about this Privacy Policy or about personal information in the Apps can be sent to <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a>. That address is not the university IT help desk.</p>
+    <p>This policy is provided by the independent app developer, Daniel Kelley. It is not a Kansas State University privacy policy, and it is not a substitute for any rules that apply to AiM or ReADY.</p>
 
-    <h2>11. Contact</h2>
-    <p>Questions about this Privacy Policy or about personal information in the Apps can be sent to <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a>.</p>
-    <p>This policy is provided by the independent app developer, Daniel Kelley. It is not a Kansas State University privacy policy, and it is not a substitute for any rules that apply to AiM or other university systems.</p>
-
-    <h2>Appendix: App Privacy questionnaire checklist</h2>
-    <p>Use this checklist when filling out App Store Connect. Adjust it after you resolve any remaining <span class="confirm">[CONFIRM: …]</span> items. “Linked to the user’s identity” means Apple’s definition: data that is connected to the staff member’s identity, such as a sign-in user ID.</p>
+    <h2>Appendix: App Privacy questionnaire answers</h2>
+    <p>“Linked to the user’s identity” means Apple’s definition: data that is connected to the staff member’s identity, such as a sign-in username.</p>
 
     <h3>Both apps</h3>
     <table>
       <thead>
         <tr>
           <th>Apple question</th>
-          <th>Current answer</th>
+          <th>Answer</th>
         </tr>
       </thead>
       <tbody>
@@ -157,14 +149,13 @@
         <tr><td>Used for third-party or developer advertising?</td><td>No</td></tr>
         <tr><td>Data sold to data brokers?</td><td>No</td></tr>
         <tr><td>Product personalization?</td><td>No</td></tr>
-        <tr><td>Health, financial, device location, contacts, browsing or search history, purchases, advertising data?</td><td>Not collected</td></tr>
-        <tr><td>Usage analytics?</td><td>Not collected</td></tr>
-        <tr><td>Crash data?</td><td>Yes. Used for App Functionality (diagnosing and fixing failures). <span class="confirm">[CONFIRM: provider assumed to be Apple’s built-in crash reports.]</span> <span class="confirm">[CONFIRM: whether this data is linked to identity.]</span></td></tr>
-        <tr><td>Performance data?</td><td>Not collected, unless it is included with the crash reporter you confirm</td></tr>
+        <tr><td>Analytics?</td><td>No</td></tr>
+        <tr><td>Health, financial or payment data, device location, contacts from the device, browsing or search history, purchase history, advertising data?</td><td>Not collected</td></tr>
       </tbody>
     </table>
+    <p>Neither app includes a crash-reporting SDK. Apple’s optional “Share With App Developers” setting is Apple’s, not a feature of these apps.</p>
 
-    <h3>K-State Facilities Custodial</h3>
+    <h3>Custodial</h3>
     <table>
       <thead>
         <tr>
@@ -172,41 +163,41 @@
           <th>Collected?</th>
           <th>Purpose</th>
           <th>Linked to identity?</th>
+          <th>Used for tracking?</th>
         </tr>
       </thead>
       <tbody>
         <tr>
           <td>User ID</td>
-          <td>Yes (sign-in credentials provided to staff)</td>
+          <td>Yes. The ReADY username is sent to the ReADY host.</td>
           <td>App Functionality</td>
           <td>Yes</td>
-        </tr>
-        <tr>
-          <td>Other user content or contact info</td>
-          <td>The App displays ReADY work orders; it does not ask the user to create that content. <span class="confirm">[CONFIRM: whether Apple should be told about cached work-order content, and whether requester names are treated as contact info.]</span></td>
-          <td>App Functionality</td>
-          <td><span class="confirm">[CONFIRM]</span></td>
+          <td>No</td>
         </tr>
         <tr>
           <td>Photos or videos</td>
           <td>No</td>
           <td>—</td>
           <td>—</td>
+          <td>—</td>
         </tr>
         <tr>
           <td>Device ID</td>
-          <td>Not described in the current design <span class="confirm">[CONFIRM]</span></td>
+          <td>No</td>
+          <td>—</td>
           <td>—</td>
           <td>—</td>
         </tr>
         <tr>
-          <td>Crash data</td>
-          <td>Yes</td>
-          <td>App Functionality</td>
-          <td><span class="confirm">[CONFIRM]</span></td>
+          <td>Location</td>
+          <td>No</td>
+          <td>—</td>
+          <td>—</td>
+          <td>—</td>
         </tr>
       </tbody>
     </table>
+    <p>The app downloads work orders and shows the requester’s name, phone, and email to the signed-in staff member. It does not send that contact information to a developer server. Phone and Mail open only if the person taps Call or Email.</p>
 
     <h3>KSU Meter Reader</h3>
     <table>
@@ -216,42 +207,48 @@
           <th>Collected?</th>
           <th>Purpose</th>
           <th>Linked to identity?</th>
+          <th>Used for tracking?</th>
         </tr>
       </thead>
       <tbody>
         <tr>
           <td>User ID</td>
-          <td>Yes (sign-in credentials provided to staff)</td>
+          <td>Yes. The AiM username is sent to the AiM host.</td>
           <td>App Functionality</td>
           <td>Yes</td>
-        </tr>
-        <tr>
-          <td>Photos or videos</td>
-          <td>Yes, when the staff member attaches a meter photo</td>
-          <td>App Functionality</td>
-          <td>Yes, as part of the submitted reading</td>
+          <td>No</td>
         </tr>
         <tr>
           <td>Other user content</td>
-          <td>Meter values, optional notes, asset tags</td>
+          <td>Yes. Odometer readings and, when entered, gallons and price per gallon are sent to AiM.</td>
           <td>App Functionality</td>
           <td>Yes</td>
+          <td>No</td>
+        </tr>
+        <tr>
+          <td>Photos or videos</td>
+          <td>No. A meter photo stays on the device.</td>
+          <td>—</td>
+          <td>—</td>
+          <td>—</td>
         </tr>
         <tr>
           <td>Device ID</td>
-          <td>Possibly, if a batch submit includes a device identifier <span class="confirm">[CONFIRM]</span></td>
-          <td>App Functionality, if used</td>
-          <td><span class="confirm">[CONFIRM]</span></td>
+          <td>No</td>
+          <td>—</td>
+          <td>—</td>
+          <td>—</td>
         </tr>
         <tr>
-          <td>Crash data</td>
-          <td>Yes</td>
-          <td>App Functionality</td>
-          <td><span class="confirm">[CONFIRM]</span></td>
+          <td>Location</td>
+          <td>No</td>
+          <td>—</td>
+          <td>—</td>
+          <td>—</td>
         </tr>
       </tbody>
     </table>
-    <p>Camera access is a system permission. It is not by itself an App Privacy data type, but any saved or uploaded meter photo is “Photos or Videos.”</p>
+    <p>The camera permission is for scanning a tag and photographing a meter. The photo-library permission is for attaching an existing picture. Those permissions are not themselves App Privacy data types.</p>
   </main>
   <footer>
     <div class="footer-inner">

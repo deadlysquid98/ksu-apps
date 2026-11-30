@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support – Independent Facilities staff apps</title>
-  <meta name="description" content="Support, FAQ, and device requirements for KSU Meter Reader and the Custodial app, independent tools for Facilities staff at Kansas State University.">
+  <meta name="description" content="Support, FAQ, and device requirements for KSU Meter Reader and Custodial, independent tools for Facilities staff at Kansas State University.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -13,13 +13,12 @@
     <div class="header-inner">
       <a class="brand" href="index.html">Independent staff apps<span>For K-State Facilities staff</span></a>
       <nav aria-label="Primary">
-                <a href="index.html">Home</a>
+        <a href="index.html">Home</a>
         <a href="support.html" aria-current="page">Support</a>
         <a href="privacy.html">Privacy Policy</a>
       </nav>
     </div>
   </header>
-
   <main id="content">
     <h1>Support</h1>
     <p class="meta">Last updated November 30, 2026</p>
@@ -27,50 +26,49 @@
     <p>These pages support two independent iOS and iPadOS apps intended for Facilities staff at Kansas State University. They are developed and published by Daniel Kelley, an individual in the Apple Developer Program.</p>
 
     <div class="notice">
-      <strong>These are not official Kansas State University apps.</strong> They are not endorsed by, approved by, or affiliated with Kansas State University. The names “K-State,” “K-State Facilities,” and “KSU” are used only to describe the intended users. This site does not use official university logos or trademarks.
+      <strong>These are not official Kansas State University apps.</strong> They are not endorsed by, approved by, or affiliated with Kansas State University. The names “K-State,” “K-State Facilities,” and “KSU” are used only to describe the intended users. This website does not display university logos.
     </div>
 
-    <p><strong>Support contact:</strong> <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a></p>
+    <p><strong>Support contact:</strong> <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a>. This address is not the university IT help desk.</p>
 
     <h2>The apps</h2>
 
-    <h3>K-State Facilities Custodial</h3>
-    <p><span class="confirm">[CONFIRM: the exact App Store name.]</span></p>
-    <p>An independent staff dashboard for open custodial work orders from the ReADY system (AiM-based) used by K-State Facilities. The current design is a read-only view. Requests are grouped by building complex, with urgent counts and elapsed time so staff can see what needs attention.</p>
+    <h3>Custodial</h3>
+    <p>A read-only dashboard of open Custodial Service Request records and open Pest records from ReADY. It cannot approve, cancel, edit, or otherwise update a request, and it has no “Update status” action.</p>
+    <p>This app is not on the App Store yet. Call it Custodial. It does not yet have an App Store name.</p>
 
-    <p><strong>What you can do in the current design</strong></p>
+    <p><strong>What you can do</strong></p>
     <ul>
-      <li>Sign in with the credentials provided to you.</li>
-      <li>See an Urgent Requests summary and a list of complexes (Throckmorton, Seaton, College of Business, Engineering, Waters, Kedzie, and Cardwell).</li>
-      <li>Open a request list for a complex, or for urgent items, and filter by All, Urgent, or Oldest.</li>
-      <li>Open a work order detail that shows location, description, requested time, and requester.</li>
-      <li>Use the app on iPhone or iPad. On iPad in landscape, urgent complexes can appear as status tiles along the side.</li>
-      <li>Switch between dark and light appearance, and pull to refresh. A last-synced time is shown when data has been loaded.</li>
+      <li>In Settings, enter the ReADY reporting username and password you were given, then tap Save. A new install starts on the Test environment. Choose Production in Settings before you use the app for real work.</li>
+      <li>The button labeled “Sign in with K-State eID” does not connect to eID. It only opens a local session on the device.</li>
+      <li>See requests grouped into seven complexes: Throckmorton, Seaton, College of Business, Engineering, Waters, Kedzie, and Cardwell. A building with no complex is listed under Other.</li>
+      <li>Urgent means a custodial request whose urgency contains “Urgent,” or a pest request marked Emergency. A request needed today stays in the complex list with a Today badge.</li>
+      <li>Open a request detail that shows location, description, requested time, and the requester’s name, phone, and email when ReADY has them. Call requester opens the Phone app. Email requester opens Mail. Those links are real.</li>
+      <li>On iPhone, open a complex list, then open a request on its own screen. iPhone does not show urgent-status tiles. On iPad in landscape, the list is on the left and the selected request is on the right, and urgent complexes can appear as tiles. On iPad in portrait, those tiles appear in a row under the list.</li>
+      <li>Pull to refresh to reload ReADY. The screen shows when the last load finished.</li>
+      <li>Switch between dark and light appearance in Settings. Dark is the default.</li>
+      <li>Turn on urgent alerts in Settings if you want them. They are off until you do. Alerts are local notifications on the device, not remote push. The first successful refresh only remembers the current urgent requests. Later refreshes can notify you about new ones. The notification does not include the requester’s name, phone, or email. An iPad with the switch on refreshes about every 15 minutes while the app is open. Closing the app stops that timer. An iPhone notifies only when someone refreshes.</li>
     </ul>
-
-    <p><strong>What is not in the current design</strong></p>
-    <ul>
-      <li>“Call requester” and “Update status” appear in the mockup as visual controls only. They do not place calls or write back to ReADY in the current design. <span class="confirm">[CONFIRM: whether a first release stays read-only.]</span></li>
-      <li>The mockup covers custodial work orders only. <span class="confirm">[CONFIRM: whether pest-control requests should also appear in the shipping app.]</span></li>
-      <li>The app does not use the camera, photo library, or the device’s location services in the current design. Room and building “location” on a work order is workplace data from ReADY, not GPS from the phone or iPad.</li>
-    </ul>
+    <p>The app does not use the camera, the photo library, or Location Services. A room or building on a request is workplace data from ReADY, not GPS.</p>
 
     <h3>KSU Meter Reader</h3>
-    <p>App Store name: <strong>KSU Meter Reader</strong>.</p>
-    <p>An independent staff app for recording utility meter readings on a route, with a particular focus on odometer-style meters. Staff scan an asset tag, enter a reading, save it on the device, and submit the whole batch at the end of the route. Submitted readings are sent to AiM.</p>
+    <p>App Store name: <strong>KSU Meter Reader</strong>. The name on the home screen is Meter Reader.</p>
+    <p>An independent staff app for recording odometer readings on motor-pool rental vehicles. The live list is titled Today’s Route. It shows rental vehicles whose estimated return date has passed and whose latest odometer was not already recorded on that return date (America/Chicago). The card title is “Test · Rental returns” or “Production · Rental returns.” An empty list means no rentals are waiting on an odometer.</p>
+    <p>KSU Meter Reader is being published as an unlisted App Store app. It will not appear in search, categories, charts, or recommendations. Staff install it from a direct link. Anyone who has that link can install it. The AiM login inside the app is what limits use.</p>
 
-    <p><strong>What you can do in the current design</strong></p>
+    <p><strong>What you can do</strong></p>
     <ul>
-      <li>Sign in with the credentials provided to you.</li>
-      <li>See the current route, progress, and recently handled assets.</li>
-      <li>Scan an asset tag with the camera, or type the tag in by hand if the camera is unavailable.</li>
-      <li>Enter a reading on a keypad. Meter types in the design are electric, water, gas, and steam.</li>
-      <li>Optionally add a photo of the meter and a short note.</li>
-      <li>Save the reading on the device so work is not lost if the app is closed or the device is offline.</li>
-      <li>Review, edit, or delete saved readings, then submit the batch when you are online. If the device is offline, the queue stays on the device and can retry when a connection returns.</li>
-      <li>See warnings before saving if a reading is lower than the last value, or looks unusually high, so a rollover, a replaced meter, or a typo can be caught.</li>
+      <li>In Settings, enter the AiM username and password you were given, then tap Save. A new install starts on the Test environment. Choose Production in Settings before you record live readings.</li>
+      <li>The button labeled “Sign in with K-State eID” does not connect to eID. It only opens a local session on the device.</li>
+      <li>Scan an asset tag with the camera, or type it. The reading screen uses the app’s own keypad.</li>
+      <li>An asset tag that starts with V is a vehicle. Its unit is miles, whole numbers only. The entry screen can also take Number of Gallons Pumped and Price Per Gallon. Enter both, or leave both blank. One filled and one blank will not save. Blank fuel fields still allow the odometer to be saved. A fuel failure after a saved odometer does not send the odometer again.</li>
+      <li>Tags that do not start with V can be recorded as electric, water, gas, or steam. That is not what the live route lists. Names such as Sample Hall, and tags such as KSU-000123, are preview data only. They are not the staff route.</li>
+      <li>Before a save, the app can warn that a reading is lower than the last one, or unusually high compared with the last one.</li>
+      <li>Save Reading stores the row on the device. Submit All sends the pending rows when the device is online. If the device is offline, or a row is rejected, it stays pending until you submit again. The app does not retry in the background.</li>
+      <li>A pending reading can be edited or deleted. After a successful submit, the app does not change that record in AiM. A correction after that is done in AiM, not in the app.</li>
+      <li>Optionally attach a meter photo from the camera or the photo library, and add a note. Photos and notes stay on the device. Submit does not upload the photo.</li>
     </ul>
-    <p>Pending and submitted readings, meter photos, notes, and any cached route data the app keeps are retained for 30 days. <span class="confirm">[CONFIRM: AiM may keep its own copies of submitted readings for a different period.]</span></p>
+    <p>There is no GPS. A building or asset location on screen comes from AiM, not from the device. Dark is the default. Settings can switch to light. iPhone is portrait. iPad can rotate.</p>
 
     <h2>Device requirements</h2>
     <table>
@@ -84,68 +82,71 @@
       </thead>
       <tbody>
         <tr>
-          <td>K-State Facilities Custodial</td>
+          <td>Custodial</td>
           <td>iPhone and iPad</td>
-          <td>iOS and iPadOS <span class="confirm">[CONFIRM: minimum version]</span></td>
-          <td>Internet access is needed to sign in and to load work orders from ReADY. If the app caches work orders on the device, that cache is kept for 30 days.</td>
+          <td>iOS 17 and iPadOS 17</td>
+          <td>Internet access is needed to load requests from ReADY. This app is not on the App Store yet.</td>
         </tr>
         <tr>
           <td>KSU Meter Reader</td>
           <td>iPhone and iPad</td>
-          <td>iOS 17 or later, and iPadOS 17 or later, as specified in the current design. <span class="confirm">[CONFIRM: this minimum for the shipping app.]</span></td>
-          <td>A camera is used to scan asset tags and to photograph meters. You can still enter a tag by hand if the camera cannot be used. <span class="confirm">[CONFIRM: whether staff can also pick an existing photo from the library.]</span> Internet access is needed to sign in and to submit a batch. Readings can be saved on the device while offline. Data the app keeps is retained for 30 days.</td>
+          <td>iOS 17 and iPadOS 17</td>
+          <td>A camera can scan a tag or photograph a meter. You can type a tag and skip the photo, or choose a photo from the library. Internet access is needed to submit pending readings to AiM. Readings can be saved on the device while offline.</td>
         </tr>
       </tbody>
     </table>
-    <p>A recent version of iOS or iPadOS and enough free storage for the app (and, for KSU Meter Reader, for queued photos) is recommended.</p>
-    <p>These apps are intended for Facilities staff at Kansas State University in the course of their work. They are not general-purpose consumer apps, and they are not official university software. <span class="confirm">[CONFIRM: how staff will be invited, for example TestFlight, an unlisted App Store link, or Apple Business Manager / custom app distribution.]</span></p>
 
     <h2>Frequently asked questions</h2>
 
-    <h3>Who can use these apps?</h3>
-    <p>They are meant for authorized Facilities staff at Kansas State University who have been given sign-in credentials. If you installed one of these apps by mistake, delete it from your device. The apps are not designed for students, visitors, or the general public.</p>
+    <h3>Who can use them?</h3>
+    <p>Facilities staff who were given an AiM login (Meter Reader) or a ReADY login (Custodial). Someone who installed an app by mistake should delete it.</p>
 
-    <h3>Are these official K-State apps?</h3>
+    <h3>Are they official K-State apps?</h3>
     <p>No. They are independent apps by Daniel Kelley. They are not official, endorsed by, or affiliated with Kansas State University.</p>
 
     <h3>How do I sign in?</h3>
-    <p>Both apps use sign-in credentials that are provided to you. If you cannot sign in, confirm that you are using the credentials you were given, then write to <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a>.</p>
+    <p>Open Settings, enter the username and password you were given, and tap Save. Meter Reader starts on Test. Choose Production before recording live readings. The same is true for Custodial. The button labeled “Sign in with K-State eID” does not connect to eID. It only opens a local session on the device.</p>
 
-    <h3>The Custodial app does not show the work orders I expect.</h3>
-    <p>The published app should load open requests from ReADY. Check the last-synced time and try pull-to-refresh. If a complex, status, or urgent item still looks wrong, include the work order number, the complex, and about what time you looked in your message to support. The design mockups used sample data only; a shipping build should say so if it is still using sample data.</p>
+    <h3>The route looks empty.</h3>
+    <p>The list is rental vehicles waiting on an odometer for an elapsed return, not every meter on campus. Pull to refresh. Confirm Test or Production is the environment you meant.</p>
 
-    <h3>Why does KSU Meter Reader ask for the camera?</h3>
-    <p>The camera is used to scan asset tags and to take a photo of a meter when you choose to attach one. The current design does not use the camera for anything else, and it does not use the device’s location services.</p>
+    <h3>Why the camera?</h3>
+    <p>To scan an asset tag, and to photograph a meter if you choose. You can type a tag and skip the photo. You can also choose a photo from the library. The app does not use GPS.</p>
 
-    <h3>What happens if I lose signal in the middle of a meter route?</h3>
-    <p>Save Reading stores the value on the device. You can keep scanning and entering readings offline. Submit the batch when you are back online. If a submit fails, the pending readings stay in the review queue so you can retry. Pending and submitted readings, photos, and cached route data the app keeps are retained for 30 days.</p>
+    <h3>I lost signal.</h3>
+    <p>Save Reading keeps the row on the device. Submit All when you are online again. A failed submit stays in the queue. Nothing is retried in the background.</p>
 
-    <h3>Can I correct a reading after I save it?</h3>
-    <p>Yes, in the current design, as long as it is still in the review queue and has not been successfully submitted. Open the queue, then edit or delete the reading. <span class="confirm">[CONFIRM: how a correction is handled after a batch has already been accepted by AiM.]</span></p>
+    <h3>Can I fix a reading?</h3>
+    <p>Edit or delete it while it is still pending. After Submit All succeeds, correct it in AiM.</p>
 
-    <h3>Do these apps show ads or track me?</h3>
-    <p>No. The apps have no advertising and no third-party tracking. They do collect crash data to help fix failures. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+    <h3>Fuel fields.</h3>
+    <p>For a vehicle, enter both gallons and price per gallon, or leave both blank. Both blank skips the fuel charge and still sends the odometer.</p>
+
+    <h3>Custodial is missing a request.</h3>
+    <p>It shows open custodial and pest requests. Pull to refresh. It cannot change a request. Call and Email open the Phone and Mail apps when a number or address is present.</p>
+
+    <h3>Ads or tracking?</h3>
+    <p>No.</p>
 
     <h3>How do I report a bug or request a change?</h3>
-    <p>Email <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a> with the app name, your device type (iPhone or iPad), the iOS or iPadOS version, what you were trying to do, and what happened instead. Do not include passwords, door codes, or other secrets in your message.</p>
+    <p>Email <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a> with the app name, your device type (iPhone or iPad), the iOS or iPadOS version, what you were trying to do, and what happened instead. Do not include passwords or other secrets in your message.</p>
 
     <h3>How is my information handled?</h3>
     <p>See the <a href="privacy.html">Privacy Policy</a> for both apps.</p>
 
-    <h3>I need to remove the app or my access.</h3>
-    <p>Delete the app from your device in the usual way. To ask for access to be turned off, or for data the apps kept to be reviewed, write to <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a>. Data the apps keep is retained for 30 days. Records already stored in AiM may follow AiM’s own rules. <span class="confirm">[CONFIRM: whether a deletion request can change records already in AiM.]</span></p>
+    <h3>Remove the app.</h3>
+    <p>Delete it on the device. That removes the local login, queued readings, and photos. It does not remove records already stored in AiM or ReADY. Emailing support does not delete an odometer row in AiM or a request in ReADY. The apps do not create the staff member’s university account, and they cannot delete it.</p>
 
     <h2>Contact</h2>
-    <p>For support with either app, email <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a>.</p>
+    <p>For support with either app, email <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a>. This address is not the university IT help desk.</p>
     <p>Please include:</p>
     <ul>
-      <li>Which app you are using (K-State Facilities Custodial or KSU Meter Reader)</li>
-      <li>Your name and the sign-in username you were given, if you have one</li>
+      <li>Which app you are using (Custodial or KSU Meter Reader)</li>
+      <li>Your name</li>
       <li>Device type and system version</li>
       <li>A short description of the problem</li>
     </ul>
     <p>Do not send passwords, one-time codes, or other credentials.</p>
-    <p>This support page is provided by the independent app developer, Daniel Kelley. It is not a Kansas State University IT help desk, and the university has not officially approved these apps.</p>
   </main>
   <footer>
     <div class="footer-inner">
