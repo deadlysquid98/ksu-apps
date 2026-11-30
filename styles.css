@@ -1,0 +1,247 @@
+:root {
+  --purple: #512888;
+  --purple-dark: #3c1d66;
+  --purple-soft: #ece4f7;
+  --purple-mid: #7c3aed;
+  --ink: #1a1224;
+  --muted: #5c5268;
+  --line: #d9d0e4;
+  --paper: #f7f5f2;
+  --card: #ffffff;
+  --warn-bg: #fff6e0;
+  --warn-border: #e2b93b;
+  --warn-ink: #5c4300;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+a { color: var(--purple); }
+a:hover { color: var(--purple-dark); }
+
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 0;
+}
+.skip:focus {
+  left: 16px;
+  top: 16px;
+  background: #fff;
+  padding: 8px 12px;
+  z-index: 10;
+}
+
+header {
+  background: var(--purple);
+  color: #fff;
+}
+
+.header-inner, main, footer .footer-inner {
+  width: min(820px, calc(100% - 40px));
+  margin: 0 auto;
+}
+
+.header-inner {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 0;
+}
+
+.brand {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-size: 1.05rem;
+}
+
+.brand span {
+  display: block;
+  font-weight: 600;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.8;
+  margin-top: 2px;
+}
+
+nav { display: flex; gap: 18px; flex-wrap: wrap; }
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  opacity: 1;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  color: #fff;
+}
+
+main { padding: 36px 0 64px; }
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  margin: 0 0 12px;
+}
+
+h2 {
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+  margin: 2.2rem 0 0.7rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--line);
+}
+
+h3 {
+  font-size: 1.12rem;
+  margin: 1.6rem 0 0.5rem;
+}
+
+p { margin: 0 0 1rem; }
+
+.lede { font-size: 1.12rem; color: var(--muted); }
+
+.meta {
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-bottom: 1.4rem;
+}
+
+.banner {
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  color: var(--warn-ink);
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin: 0 0 1.5rem;
+}
+
+.banner strong { color: var(--warn-ink); }
+
+.confirm {
+  display: inline;
+  background: var(--warn-bg);
+  border: 1px solid var(--warn-border);
+  color: var(--warn-ink);
+  border-radius: 6px;
+  padding: 0 0.35em;
+  font-weight: 600;
+  font-size: 0.95em;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin: 1.6rem 0 2rem;
+}
+
+@media (min-width: 700px) {
+  .cards { grid-template-columns: 1fr 1fr; }
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px 20px 16px;
+  box-shadow: 0 1px 0 rgba(81, 40, 136, 0.04);
+}
+
+.card h2 {
+  border: 0;
+  margin: 0 0 8px;
+  padding: 0;
+  font-size: 1.2rem;
+}
+
+.card p { color: var(--muted); }
+
+.actions { display: flex; gap: 10px; flex-wrap: wrap; margin: 1.2rem 0 0; }
+
+.button {
+  display: inline-block;
+  background: var(--purple);
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.button:hover { background: var(--purple-dark); color: #fff; }
+
+.button.secondary {
+  background: transparent;
+  color: var(--purple);
+  border: 1.5px solid var(--purple);
+}
+
+.button.secondary:hover { background: var(--purple-soft); color: var(--purple-dark); }
+
+ul, ol { margin: 0 0 1rem; padding-left: 1.2rem; }
+li { margin: 0.25rem 0; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  background: var(--card);
+  margin: 0 0 1.2rem;
+}
+
+th, td {
+  text-align: left;
+  vertical-align: top;
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+}
+
+th {
+  background: var(--purple-soft);
+  color: var(--purple-dark);
+  font-weight: 650;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  background: #fff;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.footer-inner { padding: 22px 0 32px; }
+
+footer a { color: var(--purple); }
+
+@media (max-width: 600px) {
+  .header-inner { flex-direction: column; align-items: flex-start; }
+  h1 { font-size: 1.7rem; }
+  table { display: block; overflow-x: auto; }
+}
