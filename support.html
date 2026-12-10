@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support – Independent Facilities staff apps</title>
-  <meta name="description" content="Support, FAQ, and device requirements for Facilities Leadership, Custodial, and KSU Meter Reader, independent tools for Facilities staff at Kansas State University.">
+  <meta name="description" content="Support, FAQ, and device requirements for Facilities Leadership, Custodial, KSU Meter Reader, and Key Pickup, independent tools for Facilities staff at Kansas State University.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -21,9 +21,9 @@
   </header>
   <main id="content">
     <h1>Support</h1>
-    <p class="meta">Last updated December 6, 2026</p>
+    <p class="meta">Last updated December 9, 2026</p>
 
-    <p>These pages support three independent iOS and iPadOS apps intended for Facilities staff at Kansas State University. They are developed and published by Daniel Kelley, an individual in the Apple Developer Program.</p>
+    <p>These pages support four independent iOS and iPadOS apps intended for Facilities staff at Kansas State University. They are developed and published by Daniel Kelley, an individual in the Apple Developer Program.</p>
 
     <div class="notice">
       <strong>These are not official Kansas State University apps.</strong> They are not endorsed by, approved by, or affiliated with Kansas State University. The names “K-State,” “K-State Facilities,” and “KSU” are used only to describe the intended users. This website does not display university logos.
@@ -85,6 +85,21 @@
     </ul>
     <p>There is no GPS. A building or asset location on screen comes from AiM, not from the device. Dark is the default. Settings can switch to light. iPhone is portrait. iPad can rotate.</p>
 
+    <h3 id="key-pickup">Key Pickup</h3>
+    <p>App Store name: <strong>Facilities Key Control</strong>. The name on the home screen is Key Pickup.</p>
+    <p>An independent staff app for K-State Facilities Key Control. It lists key tickets that are ready for pickup. The person receiving the keys checks each key, reads the rules, and signs on the iPhone or iPad. The signed rules page is attached to that key ticket in AiM. The ticket status is not changed.</p>
+    <p>Key Pickup is being published as an unlisted App Store app. It will not appear in search, categories, charts, or recommendations. Staff install it from a direct link. Anyone who has that link can install it. The AiM login inside the app is what limits use.</p>
+
+    <p><strong>What you can do</strong></p>
+    <ul>
+      <li>Sign in with an AiM account. The app opens on the Test environment. Settings can switch to Production. Choose Production before you use it for live pickups.</li>
+      <li>A tap skips the opening screen.</li>
+      <li>See the key tickets that are ready for pickup. Use the refresh button in the top-right corner to reload the list.</li>
+      <li>Open a ticket and confirm the key-request contact shown on it, including the email and phone when AiM has them.</li>
+      <li>The person receiving the keys checks each key, reads the rules, agrees to them, and signs on the iPhone or iPad.</li>
+      <li>Complete Pickup attaches the signed rules page, as an image, to that key ticket in AiM. It does not change the ticket status.</li>
+    </ul>
+
     <h2>Device requirements</h2>
     <table>
       <thead>
@@ -114,19 +129,25 @@
           <td>iOS 17 and iPadOS 17</td>
           <td>A camera can scan a tag or photograph a meter. You can type a tag and skip the photo, or choose a photo from the library. Internet access is needed to submit pending readings to AiM. Readings can be saved on the device while offline.</td>
         </tr>
+        <tr>
+          <td>Key Pickup</td>
+          <td>iPhone and iPad</td>
+          <td>iOS and iPadOS</td>
+          <td>Internet access is needed to sign in, list ready key tickets, and attach the signed rules page to the AiM key ticket.</td>
+        </tr>
       </tbody>
     </table>
 
     <h2>Frequently asked questions</h2>
 
     <h3>Who can use them?</h3>
-    <p>Facilities staff who were given an AiM login (Meter Reader) or a ReADY reporting login (Custodial or Leadership). Someone who installed an app by mistake should delete it.</p>
+    <p>Facilities staff who were given an AiM login (Meter Reader or Key Pickup) or a ReADY reporting login (Custodial or Leadership). Someone who installed an app by mistake should delete it.</p>
 
     <h3>Are they official K-State apps?</h3>
     <p>No. They are independent apps by Daniel Kelley. They are not official, endorsed by, or affiliated with Kansas State University.</p>
 
     <h3>How do I sign in?</h3>
-    <p>Open Settings, enter the username and password you were given, and tap Save. Meter Reader, Custodial, and Leadership each start on the Test environment. Choose Production before you use an app for live work. On Meter Reader and Custodial, the button labeled “Sign in with K-State eID” does not connect to eID. It only opens a local session on the device.</p>
+    <p>Open Settings, enter the username and password you were given, and tap Save. Meter Reader, Custodial, Leadership, and Key Pickup each start on the Test environment. Choose Production before you use an app for live work. On Meter Reader and Custodial, the button labeled “Sign in with K-State eID” does not connect to eID. It only opens a local session on the device.</p>
 
     <h3>The route looks empty.</h3>
     <p>The list is rental vehicles waiting on an odometer for an elapsed return, not every meter on campus. Pull to refresh. Confirm Test or Production is the environment you meant.</p>
@@ -152,6 +173,15 @@
     <h3>The iPad side menu is hidden in Leadership.</h3>
     <p>On iPad, the side menu can be hidden with the facility icon or the menu button. Either one brings it back.</p>
 
+    <h3>Key Pickup is missing a ticket.</h3>
+    <p>It lists key tickets that are ready for pickup. Use the refresh button in the top-right corner to reload the list. Confirm Test or Production is the environment you meant.</p>
+
+    <h3>The opening screen stays up in Key Pickup.</h3>
+    <p>Tap the opening screen to skip it.</p>
+
+    <h3>Does Key Pickup change the ticket status?</h3>
+    <p>No. Complete Pickup attaches the signed rules page to that key ticket in AiM. The ticket status is not changed.</p>
+
     <h3>Ads or tracking?</h3>
     <p>No.</p>
 
@@ -159,7 +189,7 @@
     <p>Email <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a> with the app name, your device type (iPhone or iPad), the iOS or iPadOS version, what you were trying to do, and what happened instead. Do not include passwords or other secrets in your message.</p>
 
     <h3>How is my information handled?</h3>
-    <p>See the <a href="privacy.html">Privacy Policy</a> for all three apps.</p>
+    <p>See the <a href="privacy.html">Privacy Policy</a> for all four apps.</p>
 
     <h3>Remove the app.</h3>
     <p>Delete it on the device. That removes the local login, queued readings, and photos. It does not remove records already stored in AiM or ReADY. Emailing support does not delete an odometer row in AiM or a request in ReADY. The apps do not create the staff member’s university account, and they cannot delete it.</p>
@@ -168,7 +198,7 @@
     <p>For support with any of these apps, email <a href="mailto:dkelley97@ksu.edu">dkelley97@ksu.edu</a>. This address is not the university IT help desk.</p>
     <p>Please include:</p>
     <ul>
-      <li>Which app you are using (Facilities Leadership, Custodial, or KSU Meter Reader)</li>
+      <li>Which app you are using (Facilities Leadership, Custodial, KSU Meter Reader, or Key Pickup)</li>
       <li>Your name</li>
       <li>Device type and system version</li>
       <li>A short description of the problem</li>
@@ -178,7 +208,7 @@
   <footer>
     <div class="footer-inner">
       <p>Independent apps by Daniel Kelley. Not official Kansas State University software.<br>
-      <a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a><br>Last updated December 6, 2026</p>
+      <a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a><br>Last updated December 9, 2026</p>
     </div>
   </footer>
 </body>

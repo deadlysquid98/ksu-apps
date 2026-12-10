@@ -1,10 +1,11 @@
 # Independent Facilities staff apps
 
-Public support and privacy pages for three independent iOS and iPadOS apps intended for Facilities staff at Kansas State University:
+Public support and privacy pages for four independent iOS and iPadOS apps intended for Facilities staff at Kansas State University:
 
 - **Facilities Leadership** (home screen name: Leadership)
 - **Custodial** (home screen name: Custodial)
 - **KSU Meter Reader** (home screen name: Meter Reader)
+- **Key Pickup** (App Store name: Facilities Key Control; home screen name: Key Pickup)
 
 These are unlisted App Store apps. They are not official Kansas State University apps, and they are not endorsed by, approved by, or affiliated with Kansas State University. This website does not display university logos.
 
