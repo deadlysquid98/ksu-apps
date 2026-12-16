@@ -21,7 +21,7 @@
   </header>
   <main id="content">
     <h1>Support</h1>
-    <p class="meta">Last updated December 9, 2026</p>
+    <p class="meta">Last updated December 16, 2026</p>
 
     <p>These pages support four independent iOS and iPadOS apps intended for Facilities staff at Kansas State University. They are developed and published by Daniel Kelley, an individual in the Apple Developer Program.</p>
 
@@ -34,18 +34,19 @@
     <h2>The apps</h2>
 
     <h3>Custodial</h3>
-    <p>A read-only dashboard of open Custodial Service Request records and open Pest records from ReADY. It cannot approve, cancel, edit, or otherwise update a request, and it has no “Update status” action. The name on the home screen is Custodial.</p>
-    <p>Custodial is an unlisted App Store app. It will not appear in search, categories, charts, or recommendations. Staff install it from a direct link. Anyone who has that link can install it. The ReADY reporting login inside the app is what limits use.</p>
+    <p>A dashboard of open Custodial Service Request records and open Pest records from ReADY. When the AiM login is allowed, the person can complete a custodial phase, and the comment they enter is written on the phase notes in AiM. The app does not approve or cancel the ReADY request. Pest requests stay visible. Another team closes that work. The name on the home screen is Custodial.</p>
+    <p>Custodial is an unlisted App Store app. It will not appear in search, categories, charts, or recommendations. Staff install it from a direct link. Anyone who has that link can install it. The AiM sign-in inside the app is what limits use.</p>
 
     <p><strong>What you can do</strong></p>
     <ul>
-      <li>In Settings, enter the ReADY reporting username and password you were given, then tap Save. A new install starts on the Test environment. Choose Production in Settings before you use the app for real work.</li>
+      <li>The app starts at Sign in with AiM. Enter the AiM username and password you were given. A new install starts on the Test environment. Choose Production in Settings before you use the app for real work.</li>
       <li>The button labeled “Sign in with K-State eID” does not connect to eID. It only opens a local session on the device.</li>
       <li>See requests grouped into seven complexes: Throckmorton, Seaton, College of Business, Engineering, Waters, Kedzie, and Cardwell. A building with no complex is listed under Other.</li>
       <li>Urgent means a custodial request whose urgency contains “Urgent,” or a pest request marked Emergency. A request needed today stays in the complex list with a Today badge.</li>
       <li>Open a request detail that shows location, description, requested time, and the requester’s name, phone, and email when ReADY has them. Call requester opens the Phone app. Email requester opens Mail. Those links are real.</li>
       <li>On iPhone, open a complex list, then open a request on its own screen. iPhone does not show urgent-status tiles. On iPad in landscape, the list is on the left and the selected request is on the right, and urgent complexes can appear as tiles. On iPad in portrait, those tiles appear in a row under the list.</li>
       <li>Pull to refresh to reload ReADY. The screen shows when the last load finished.</li>
+      <li>When your AiM login is allowed, complete a custodial phase and enter a comment. The comment is written on the phase notes in AiM.</li>
       <li>Switch between dark and light appearance in Settings. Dark is the default.</li>
       <li>Turn on urgent alerts in Settings if you want them. They are off until you do. Alerts are local notifications on the device, not remote push. The first successful refresh only remembers the current urgent requests. Later refreshes can notify you about new ones. The notification does not include the requester’s name, phone, or email. An iPad with the switch on refreshes about every 15 minutes while the app is open. Closing the app stops that timer. An iPhone notifies only when someone refreshes.</li>
     </ul>
@@ -115,7 +116,7 @@
           <td>Custodial</td>
           <td>iPhone and iPad</td>
           <td>iOS 17 and iPadOS 17</td>
-          <td>Internet access is needed to load requests from ReADY. An unlisted App Store app.</td>
+          <td>Internet access is needed to sign in with AiM, load requests from ReADY, and complete a custodial phase in AiM. An unlisted App Store app.</td>
         </tr>
         <tr>
           <td>Facilities Leadership</td>
@@ -141,13 +142,13 @@
     <h2>Frequently asked questions</h2>
 
     <h3>Who can use them?</h3>
-    <p>Facilities staff who were given an AiM login (Meter Reader or Key Pickup) or a ReADY reporting login (Custodial or Leadership). Someone who installed an app by mistake should delete it.</p>
+    <p>Facilities staff who were given an AiM login (Custodial, Meter Reader, or Key Pickup) or a ReADY reporting login (Leadership). Someone who installed an app by mistake should delete it.</p>
 
     <h3>Are they official K-State apps?</h3>
     <p>No. They are independent apps by Daniel Kelley. They are not official, endorsed by, or affiliated with Kansas State University.</p>
 
     <h3>How do I sign in?</h3>
-    <p>Open Settings, enter the username and password you were given, and tap Save. Meter Reader, Custodial, Leadership, and Key Pickup each start on the Test environment. Choose Production before you use an app for live work. On Meter Reader and Custodial, the button labeled “Sign in with K-State eID” does not connect to eID. It only opens a local session on the device.</p>
+    <p>Custodial starts at Sign in with AiM; enter the AiM username and password you were given. For the other apps, open Settings, enter the username and password you were given, and tap Save. Meter Reader, Custodial, Leadership, and Key Pickup each start on the Test environment. Choose Production before you use an app for live work. On Meter Reader and Custodial, the button labeled “Sign in with K-State eID” does not connect to eID. It only opens a local session on the device.</p>
 
     <h3>The route looks empty.</h3>
     <p>The list is rental vehicles waiting on an odometer for an elapsed return, not every meter on campus. Pull to refresh. Confirm Test or Production is the environment you meant.</p>
@@ -165,7 +166,7 @@
     <p>For a vehicle, enter both gallons and price per gallon, or leave both blank. Both blank skips the fuel charge and still sends the odometer.</p>
 
     <h3>Custodial is missing a request.</h3>
-    <p>It shows open custodial and pest requests. Pull to refresh. It cannot change a request. Call and Email open the Phone and Mail apps when a number or address is present.</p>
+    <p>It shows open custodial and pest requests. Pull to refresh. It does not approve or cancel the ReADY request. Call and Email open the Phone and Mail apps when a number or address is present.</p>
 
     <h3>Leadership is missing a request.</h3>
     <p>It shows open work requests from ReADY across five maintenance zones and the custodial complexes. Urgent requests are listed first. Key requests stay on the Admin queue. Confirm Test or Production is the environment you meant. The board refreshes about every 5 minutes while the app is open. The app cannot change a request, and it does not text zone leads.</p>
@@ -208,7 +209,7 @@
   <footer>
     <div class="footer-inner">
       <p>Independent apps by Daniel Kelley. Not official Kansas State University software.<br>
-      <a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a><br>Last updated December 9, 2026</p>
+      <a href="index.html">Home</a> · <a href="privacy.html">Privacy Policy</a><br>Last updated December 16, 2026</p>
     </div>
   </footer>
 </body>

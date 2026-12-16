@@ -21,7 +21,7 @@
   </header>
   <main id="content">
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: November 30, 2026<br>Last updated: December 9, 2026</p>
+    <p class="meta">Effective date: November 30, 2026<br>Last updated: December 16, 2026</p>
 
     <p>This Privacy Policy applies to all of the following iOS and iPadOS apps (the “Apps”):</p>
     <ul>
@@ -44,10 +44,10 @@
       <li>The Apps are independent workplace tools, not official university software and not consumer social apps.</li>
       <li>They are not intended for children.</li>
       <li>The Apps include <strong>no advertising</strong>, <strong>no tracking</strong>, and <strong>no sale of personal data</strong>. They do not use analytics, device location, the device’s contacts, health data, or payment data.</li>
-      <li>Staff enter a login in Settings and tap Save. Meter Reader and Key Pickup use an AiM username and password. Custodial and Leadership use a ReADY reporting username and password. The username and password stay on the device until someone saves a different login or deletes the app. There is no timed expiry. In Leadership, the password stays in the device keychain.</li>
+      <li>Staff enter a login in Settings and tap Save. Meter Reader, Custodial, and Key Pickup use an AiM username and password. Custodial starts at Sign in with AiM. Leadership uses a ReADY reporting username and password. The username and password stay on the device until someone saves a different login or deletes the app. There is no timed expiry. In Custodial and Leadership, the password stays in the device keychain.</li>
       <li>On Meter Reader and Custodial, the button labeled “Sign in with K-State eID” does not connect to eID. It only opens a local session on the device.</li>
       <li>KSU Meter Reader sends the AiM username, odometer readings, and, when entered, gallons and price per gallon to AiM. Optional meter photos and notes stay on the device. Submit does not upload the photo.</li>
-      <li>Custodial sends the ReADY username to the ReADY host and downloads open custodial and pest requests for the signed-in staff member to view. It does not update those requests, and it does not send requester contact information to a developer server.</li>
+      <li>Custodial sends an AiM username and password to K-State AiM so the person can open the dashboard and, when that login is allowed, complete a custodial phase. The comment they enter is written on the phase notes in AiM. The AiM password stays in the device keychain. Open custodial and pest requests are loaded from ReADY with a built-in reporting account. Request records, including names and contact fields returned by ReADY, are shown in the app and are not sold or used for tracking or advertising. The app does not approve or cancel the ReADY request. Pest requests stay visible. Another team closes that work. It does not send requester contact information to a developer server.</li>
       <li>Leadership sends the ReADY reporting username with each refresh and loads open work request records from ReADY, including names and contact fields on those records. It does not approve, cancel, edit, or assign work, and it does not text zone leads.</li>
       <li>Key Pickup sends the AiM username to K-State AiM servers, lists key tickets that are ready for pickup, and attaches the signed rules image to the key ticket. It does not change the ticket status.</li>
       <li>None of the apps include a crash-reporting SDK. Apple’s optional “Share With App Developers” setting is Apple’s, not a feature of these apps.</li>
@@ -81,8 +81,10 @@
     <p>None of the apps include a crash-reporting SDK. Apple’s optional “Share With App Developers” setting is Apple’s, not a feature of these apps.</p>
 
     <h3>3.1 Custodial</h3>
-    <p><strong>Purpose of the app.</strong> Show open Custodial Service Request records and open Pest records from ReADY, grouped by building complex, with urgent and today indicators. The app is read-only. It cannot approve, cancel, edit, or otherwise update a request.</p>
-    <p><strong>Account and identifiers.</strong> Staff enter a ReADY reporting username and password in Settings and tap Save. The ReADY username is sent to the ReADY host. This User ID is linked to the person and is used for app functionality. It is not used for tracking. The login stays on the device until someone saves a different login or deletes the app.</p>
+    <p><strong>Purpose of the app.</strong> Show open Custodial Service Request records and open Pest records from ReADY, grouped by building complex, with urgent and today indicators. When the AiM login is allowed, the person can complete a custodial phase. The app does not approve or cancel the ReADY request.</p>
+    <p>Custodial sends an AiM username and password to K-State AiM so the person can open the dashboard and, when that login is allowed, complete a custodial phase. The comment they enter is written on the phase notes in AiM. The AiM password stays in the device keychain. Open custodial and pest requests are loaded from ReADY with a built-in reporting account. Request records, including names and contact fields returned by ReADY, are shown in the app and are not sold or used for tracking or advertising. The app does not approve or cancel the ReADY request. Pest requests stay visible. Another team closes that work.</p>
+    <p><strong>Account and identifiers.</strong> The app starts at Sign in with AiM. The person signs in with an AiM username and password. The AiM username is sent to K-State AiM, and open custodial and pest requests are loaded from ReADY with a built-in reporting account. User ID covers the AiM username and the built-in ReADY reporting username. This User ID is linked to the person and is used for app functionality. It is not used for tracking. The login stays on the device until someone saves a different login or deletes the app. The AiM password stays in the device keychain.</p>
+    <p><strong>Other user content.</strong> Other User Content covers the requests loaded from ReADY and the completion comment sent to AiM. This data is linked to the person and is used for app functionality. It is not used for tracking.</p>
     <p><strong>Work order content.</strong> The app downloads work orders and shows the requester’s name, phone, and email to the signed-in staff member when ReADY has them. It does not send that contact information to a developer server. Phone and Mail open only if the person taps Call requester or Email requester.</p>
     <p><strong>Photos, camera, and location services.</strong> Not used. A work order’s room or building location is workplace data from ReADY, not the device’s GPS location.</p>
     <p><strong>Intended Apple privacy uses.</strong> App Functionality only. Not used for Third-Party Advertising, the Developer’s Advertising or Marketing, Analytics, Product Personalization, or tracking.</p>
@@ -130,15 +132,15 @@
     <h2>5. How the information is shared</h2>
     <p>The Apps may transmit information to:</p>
     <ul>
-      <li><strong>AiM</strong>, when KSU Meter Reader submits a reading (the AiM username, the odometer, and, when entered, gallons and price per gallon), and when Key Pickup signs in, loads ready key tickets, or attaches the signed rules image to a key ticket</li>
-      <li><strong>ReADY</strong>, when Custodial or Leadership signs in with the ReADY reporting username and downloads open requests</li>
+      <li><strong>AiM</strong>, when KSU Meter Reader submits a reading (the AiM username, the odometer, and, when entered, gallons and price per gallon), when Custodial signs in with an AiM username and password or completes a custodial phase (the comment is written on the phase notes in AiM), and when Key Pickup signs in, loads ready key tickets, or attaches the signed rules image to a key ticket</li>
+      <li><strong>ReADY</strong>, when Custodial loads open custodial and pest requests with a built-in reporting account, and when Leadership signs in with the ReADY reporting username and downloads open requests</li>
       <li><strong>Apple</strong>, as needed to distribute, install, or operate the Apps through the App Store or related Apple services</li>
     </ul>
     <p>Information in AiM or ReADY is also subject to whatever rules apply there. The Developer does not sell personal information and does not share it with data brokers, advertisers, or unrelated third parties.</p>
 
     <h2>6. Storage, security, and retention</h2>
-    <p><strong>On the device.</strong> Each app can keep the saved login on the device until someone saves a different login or deletes the app. In Leadership, the password stays in the device keychain. KSU Meter Reader also keeps pending readings, and any photos or notes, on the device. Nothing in the apps expires on a timed schedule.</p>
-    <p><strong>In AiM or ReADY.</strong> Submitted odometer readings, and signed rules images attached to key tickets, live in AiM. Open requests that Custodial and Leadership display live in ReADY. Those systems keep their own records.</p>
+    <p><strong>On the device.</strong> Each app can keep the saved login on the device until someone saves a different login or deletes the app. In Custodial and Leadership, the password stays in the device keychain. KSU Meter Reader also keeps pending readings, and any photos or notes, on the device. Nothing in the apps expires on a timed schedule.</p>
+    <p><strong>In AiM or ReADY.</strong> Submitted odometer readings, and signed rules images attached to key tickets, live in AiM. Open requests that Custodial and Leadership display live in ReADY. A completion comment entered in Custodial is written on the phase notes in AiM. Those systems keep their own records.</p>
     <p><strong>Security.</strong> The Apps use ordinary HTTPS. Custodial, KSU Meter Reader, and Key Pickup declare that they do not use non-exempt encryption. No method of transmission or storage is perfectly secure.</p>
 
     <h2>7. Your choices and requests</h2>
@@ -194,7 +196,14 @@
       <tbody>
         <tr>
           <td>User ID</td>
-          <td>Yes. The ReADY username is sent to the ReADY host.</td>
+          <td>Yes. User ID covers the AiM username sent to K-State AiM and the built-in ReADY reporting username used to load requests from ReADY.</td>
+          <td>App Functionality</td>
+          <td>Yes</td>
+          <td>No</td>
+        </tr>
+        <tr>
+          <td>Other user content</td>
+          <td>Yes. The requests loaded from ReADY, and the completion comment sent to AiM.</td>
           <td>App Functionality</td>
           <td>Yes</td>
           <td>No</td>
@@ -399,7 +408,7 @@
   <footer>
     <div class="footer-inner">
       <p>Independent apps by Daniel Kelley. Not official Kansas State University software.<br>
-      <a href="index.html">Home</a> · <a href="support.html">Support</a><br>Last updated December 9, 2026</p>
+      <a href="index.html">Home</a> · <a href="support.html">Support</a><br>Last updated December 16, 2026</p>
     </div>
   </footer>
 </body>
